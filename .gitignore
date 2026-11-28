@@ -1,0 +1,18 @@
+# Arquivos Java compilados
+*.class
+
+# Pastas de compilação
+bin/
+out/
+target/
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Configurações locais do editor
+.vscode/
+
+# Arquivos temporários
+*.tmp
+~$*.xlsx
